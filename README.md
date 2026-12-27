@@ -1,150 +1,178 @@
-# Due-Diligence-Beneficial-Ownership-
-SIGIL Due Diligence. It helps an investigator take records from several sources, work out which ones describe the same person or company, map who owns whom, and produce a report where every decision shows its evidence. It reads and writes BODS v0.4, runs entirely in a browser with nothing to install, works offline, and keeps a tamper-evident record
-
-
+<!--
 SIGIL Due Diligence
+Community Edition · Preview 1.0.0-preview.1
+-->
 
-Investigative Intelligence. Entity Resolution. Beneficial Ownership.
+<div align="center">
 
-""Community Edition" (https://img.shields.io/badge/Edition-Community%20Edition-blue?style=for-the-badge)" (https://github.com/thuram-nana)
-""Preview Release" (https://img.shields.io/badge/Release-Preview-orange?style=for-the-badge)" (https://github.com/thuram-nana)
-""Version" (https://img.shields.io/badge/Version-1.0.0--preview.1-lightgrey?style=for-the-badge)" (https://github.com/thuram-nana)
-""License" (https://img.shields.io/badge/License-MPL--2.0-green?style=for-the-badge)" (LICENSE)
-""BODS" (https://img.shields.io/badge/BODS-0.4-informational?style=for-the-badge)" (https://standard.openownership.org/)
+# SIGIL Due Diligence
 
-Developed by SIGIL SARL
+### Investigative intelligence. Entity resolution. Beneficial ownership.
 
-Sovereign Integrity Governance Infrastructure Labs
+**A locally operated investigation workspace for connecting records, reviewing identity candidates, analysing ownership structures and producing evidence-backed reports.**
+
+[![Community Edition](https://img.shields.io/badge/Edition-Community%20Edition-25282B?style=for-the-badge)](https://github.com/thuram-nana/Due-Diligence-Beneficial-Ownership-)
+[![Preview](https://img.shields.io/badge/Release-Preview-E0623F?style=for-the-badge)](https://github.com/thuram-nana/Due-Diligence-Beneficial-Ownership-/releases)
+[![Version](https://img.shields.io/badge/Version-1.0.0--preview.1-64748b?style=for-the-badge)](CHANGELOG.md)
+[![MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-2563eb?style=for-the-badge)](LICENSE)
+[![BODS](https://img.shields.io/badge/Data%20standard-BODS%200.4-0f766e?style=for-the-badge)](https://standard.openownership.org/)
+
+**Developed by SIGIL SARL**  
+*Sovereign Integrity Governance Infrastructure Labs*
+
+</div>
 
 ---
 
-01. Introduction
+## Contents
 
-SIGIL Due Diligence is an investigative application developed by SIGIL SARL to help investigators, researchers and organisations analyse fragmented records, identify relationships between people and companies, investigate beneficial ownership structures, and produce evidence-backed reports.
+- [Overview](#overview)
+- [Community Edition](#community-edition)
+- [Investigation workflow](#investigation-workflow)
+- [Core capabilities](#core-capabilities)
+- [System architecture](#system-architecture)
+- [Supported data formats](#supported-data-formats)
+- [Operating modes](#operating-modes)
+- [Performance reference](#performance-reference)
+- [Privacy, security and limitations](#privacy-security-and-limitations)
+- [Testing](#testing)
+- [Languages](#languages)
+- [Project structure](#project-structure)
+- [Community participation](#community-participation)
+- [Project status](#project-status)
+- [Licence and acknowledgements](#licence-and-acknowledgements)
 
-The application brings together entity resolution, record matching, beneficial ownership analysis, investigation management, evidence tracking, inconsistency detection and investigative reporting in a locally operated environment.
+---
 
-SIGIL Due Diligence is built around a fundamental investigative principle:
+## Overview
 
-«A potential match is not proof of identity. An ownership relationship must be supported by evidence.»
+SIGIL Due Diligence is an investigative application developed by **SIGIL SARL**. It helps investigators, researchers and organisations analyse fragmented records, identify candidate relationships between people and companies, examine beneficial ownership structures, and prepare reports in which investigative decisions can be traced to their supporting evidence.
 
-The system does not automatically merge records or turn algorithmic estimates into established facts. Candidate matches are presented for human review, and ownership analysis relies on supported identity links and source declarations.
+The application brings together:
 
-02. Community Edition
+- Source-data ingestion and record processing.
+- Entity resolution and candidate matching.
+- Human review of potential identity matches.
+- Direct and indirect beneficial ownership analysis.
+- Investigation and evidence management.
+- Inconsistency detection.
+- Investigative reporting and exports.
+- Hash-linked investigation history.
 
-This repository contains the SIGIL Due Diligence Community Edition.
+The system is built around a core investigative rule:
 
-The Community Edition provides access to the core investigative capabilities of the platform for community evaluation, research, experimentation and feedback.
+> **A potential match is not proof of identity. An ownership relationship must be supported by evidence.**
 
-Its purpose is to make evidence-driven due diligence and beneficial ownership analysis more accessible while allowing the SIGIL team to improve the platform through practical use and community participation.
+Similarity scores and algorithmic candidates are not treated as established facts. Records are not automatically merged. Investigators review candidate matches and decide whether to support, reject or leave them unresolved. Ownership analysis is based on supported identity links and source declarations.
 
-What the Community Edition provides
+## Community Edition
+
+This repository contains the **SIGIL Due Diligence Community Edition**, preview release **1.0.0-preview.1**.
+
+The Community Edition makes core investigative capabilities available for community evaluation, research, experimentation and feedback. It is intended to support practical use and iterative improvement while the platform continues to develop.
+
+### Community Edition at a glance
+
+| Attribute | Details |
+|---|---|
+| Product | SIGIL Due Diligence |
+| Edition | Community Edition |
+| Release channel | Preview |
+| Version | 1.0.0-preview.1 |
+| Developer | SIGIL SARL |
+| Licence | Mozilla Public License 2.0 (MPL-2.0) |
+| Data standard | Beneficial Ownership Data Standard (BODS) 0.4 |
+| Interfaces | English and French |
+| Operating modes | Standalone browser and local Python |
+
+### Included capabilities
 
 - Standalone browser operation.
-- Offline investigation capability.
-- Local Python operating mode.
+- Offline investigation capability in standalone mode.
+- Local Python operating mode for larger datasets.
 - Entity resolution and record matching.
-- Beneficial ownership reconstruction.
+- Beneficial ownership reconstruction and analysis.
 - Human-reviewed matching decisions.
 - Evidence-linked investigation records.
 - BODS 0.4 interoperability.
-- Investigation reports and exports.
+- Investigation reports and data exports.
 - Hash-linked investigation history.
 - English and French interfaces.
 
-Release information
+This is a preview release. It does not represent institutional accreditation, independent security certification, production approval or endorsement by a government or international organisation.
 
-Attribute| Details
-Product| SIGIL Due Diligence
-Edition| Community Edition
-Release| Preview
-Version| 1.0.0-preview.1
-Developer| SIGIL SARL
-Licence| Mozilla Public License 2.0
-Data standard| BODS 0.4
-Languages| English and French
+## Investigation workflow
 
-This is a preview release. It is not a representation of institutional accreditation, independent security certification or production approval by a government or international organisation.
+SIGIL Due Diligence follows a structured process from investigation creation and source collection through identity review, ownership analysis and reporting.
 
-03. Investigation Workflow
+The workflow preserves the distinction between original source information, algorithmically generated candidates, investigator decisions and ownership conclusions.
 
-SIGIL Due Diligence follows a structured investigative process, from initial source collection to evidence-backed reporting.
+### End-to-end workflow
 
-The workflow is designed to preserve the distinction between source information, algorithmically generated candidates, investigator decisions and ownership conclusions.
-
-End-to-end workflow
-
+```mermaid
 flowchart TD
-    A(["START INVESTIGATION"])
+    A([Start investigation]) --> B[01 · Create investigation]
+    B --> C[Define purpose and legal basis]
+    C --> D[02 · Import source records]
+    D --> E[CSV · XLSX · JSON · BODS 0.4]
+    E --> F[03 · Read and process records]
+    F --> G[04 · Entity resolution]
+    G --> H[Generate candidate matches]
+    H --> I[Compare attributes and source evidence]
+    I --> J{05 · Human review}
+    J -->|Supported| K[Supported identity link]
+    J -->|Rejected| L[Rejected candidate]
+    J -->|Unresolved| M[Leave open for further review]
+    K --> N[06 · Ownership reconstruction]
+    N --> O[Build ownership relationships]
+    O --> P[07 · Consistency checks]
+    P --> Q[Identify inconsistencies and evidence gaps]
+    Q --> R[08 · Investigative reporting]
+    R --> S[Export reports and evidence]
+    S --> T[09 · Review investigation history]
+    T --> U([Investigation output])
 
-    A --> B["01 · Create Investigation"]
-    B --> C["Define Purpose and Legal Basis"]
-    C --> D["02 · Import Source Records"]
-
-    D --> E["CSV · XLSX · JSON · BODS 0.4"]
-    E --> F["03 · Read and Process Records"]
-
-    F --> G["04 · Entity Resolution"]
-    G --> H["Generate Candidate Matches"]
-    H --> I["Compare Attributes and Evidence"]
-
-    I --> J{"05 · Human Review"}
-
-    J -->|"Supported"| K["Supported Identity Link"]
-    J -->|"Rejected"| L["Rejected Candidate"]
-    J -->|"Unresolved"| M["Leave Open for Further Review"]
-
-    K --> N["06 · Ownership Reconstruction"]
-    N --> O["Build Ownership Relationships"]
-    O --> P["07 · Consistency Checks"]
-
-    P --> Q["Identify Inconsistencies and Gaps"]
-    Q --> R["08 · Investigative Reporting"]
-
-    R --> S["Export Reports and Evidence"]
-    S --> T["09 · Review Investigation History"]
-
-    T --> U(["INVESTIGATION OUTPUT"])
-
-    classDef start fill:#172554,stroke:#3b82f6,color:#ffffff,stroke-width:2px
-    classDef process fill:#111827,stroke:#64748b,color:#ffffff
-    classDef decision fill:#422006,stroke:#f59e0b,color:#ffffff,stroke-width:2px
-    classDef output fill:#052e16,stroke:#22c55e,color:#ffffff,stroke-width:2px
-
-    class A,U start
+    classDef start fill:#172554,stroke:#3b82f6,color:#fff,stroke-width:2px
+    classDef process fill:#25282b,stroke:#64748b,color:#fff
+    classDef decision fill:#422006,stroke:#e0623f,color:#fff,stroke-width:2px
+    classDef output fill:#123524,stroke:#22a06b,color:#fff,stroke-width:2px
+    class A start
     class B,C,D,E,F,G,H,I,K,L,M,N,O,P,Q,R,S,T process
     class J decision
+    class U output
+```
 
-Workflow stages
+### Workflow stages
 
-Stage| Process| Result
-01| Investigation creation| Investigation workspace
-02| Source ingestion| Imported source records
-03| Record processing| Structured records
-04| Entity resolution| Candidate matches
-05| Human review| Supported, rejected or unresolved decisions
-06| Ownership reconstruction| Ownership relationships
-07| Consistency checks| Identified inconsistencies
-08| Investigative reporting| Evidence-backed reports
-09| History review| Traceable investigation history
+| Stage | Activity | Result |
+|---|---|---|
+| 01 | Create an investigation | Investigation workspace |
+| 02 | Import source records | Imported source datasets |
+| 03 | Read and process records | Structured records |
+| 04 | Entity resolution | Candidate matches |
+| 05 | Human review | Supported, rejected or unresolved decisions |
+| 06 | Ownership reconstruction | Evidence-supported ownership relationships |
+| 07 | Consistency checks | Identified inconsistencies and gaps |
+| 08 | Investigative reporting | Reports and evidence exports |
+| 09 | History review | Traceable investigation events |
 
-Human review is central
+### Human review is central
 
-A matching algorithm can identify similarities between records, but similarity alone cannot establish that two records refer to the same individual or company.
+A matching algorithm can identify similarities between records. Similarity alone cannot establish that two records refer to the same person or company.
 
 Investigators can:
 
 - Support a candidate match.
 - Reject a candidate match.
 - Leave a candidate unresolved.
-- Review the available evidence.
-- Record the reason for a decision.
+- Review the available attributes and source evidence.
+- Record the rationale for a decision.
 
-Ownership reconstruction uses supported identity relationships and source declarations rather than treating every possible match as established fact.
+Ownership reconstruction uses supported identity relationships and source declarations. A possible match is not silently converted into an ownership fact.
 
-04. Core Capabilities
+## Core capabilities
 
-4.1 Entity Resolution
+### 1. Entity resolution
 
 Identify candidate relationships across records originating from different sources.
 
@@ -157,7 +185,7 @@ Capabilities include:
 - Evidence review.
 - Human-supported identity decisions.
 
-4.2 Beneficial Ownership Analysis
+### 2. Beneficial ownership analysis
 
 Analyse direct and indirect ownership relationships between legal entities and natural persons.
 
@@ -166,32 +194,26 @@ Capabilities include:
 - Ownership relationship reconstruction.
 - Multi-level ownership tracing.
 - Indirect ownership calculations.
-- Ownership structure visualization.
+- Ownership structure visualisation.
 - Circular ownership detection.
 - Source-linked ownership information.
 
-Indirect ownership calculations use the ownership percentages along a path. The application does not independently establish ownership where the underlying source information is absent or unsupported.
+Indirect ownership calculations use ownership percentages along a path. The application does not independently establish ownership when underlying source information is absent or unsupported.
 
-4.3 Investigation Management
+### 3. Investigation management
 
-Organise investigative work into individual cases.
-
-An investigation can contain:
+Organise investigative work into individual cases. An investigation can contain:
 
 - Imported source datasets.
-- Candidate matches.
-- Review decisions.
+- Candidate matches and review decisions.
 - Ownership relationships.
-- Investigation notes.
-- Evidence references.
+- Investigation notes and evidence references.
 - Reports and exports.
 - Recorded investigation events.
 
-4.4 Inconsistency Detection
+### 4. Inconsistency detection
 
-Identify information that requires additional examination.
-
-Examples include:
+Identify information that requires additional examination, including:
 
 - Conflicting ownership declarations.
 - Ownership percentages exceeding 100%.
@@ -199,52 +221,46 @@ Examples include:
 - Contradictory identity decisions.
 - Unresolved identity relationships.
 
-These findings are investigative indicators, not automatic determinations of fraud or wrongdoing.
+These findings are investigative indicators. They are not automatic determinations of fraud, misconduct or wrongdoing.
 
-4.5 Evidence and Audit History
+### 5. Evidence and investigation history
 
-The application maintains a hash-linked history of investigation events.
+The application maintains a hash-linked history of investigation events. This can help identify certain alterations to recorded events.
 
-This supports the identification of certain alterations to recorded events.
+The history is **tamper-evident, not tamper-proof**. A person who controls the complete investigation file may be able to rebuild the history. Independent retention of verification data is necessary for stronger assurance.
 
-The history is tamper-evident, not tamper-proof. A person with control over the complete investigation file may be able to rebuild the history. Independent retention of verification data is important for stronger assurance.
+### 6. Investigative reporting
 
-4.6 Investigative Reporting
+Generate reports that connect investigative conclusions to the records and evidence supporting them. Reporting can include:
 
-Generate reports that connect investigative conclusions to the records and evidence supporting them.
-
-The reporting process can include:
-
-- Source references.
-- Record-level information.
-- Matching decisions.
+- Source references and record-level information.
+- Matching decisions and review rationale.
 - Ownership relationships.
-- Review rationale.
 - Identified inconsistencies.
 - Investigation history.
 
-05. System Architecture
+## System architecture
 
-SIGIL Due Diligence combines source readers, matching engines, investigation management, ownership analysis and reporting.
+SIGIL Due Diligence combines source readers, matching engines, investigation management, ownership analysis, validation and reporting.
 
-Logical architecture
+### Logical architecture
 
+```mermaid
 flowchart TB
-
     subgraph INPUT["DATA INPUT"]
-        CSV["CSV Files"]
-        XLSX["Excel Files"]
-        JSON["JSON Files"]
-        BODS["BODS 0.4 Data"]
+        CSV["CSV files"]
+        XLSX["Excel files"]
+        JSON["JSON files"]
+        BODS["BODS 0.4 data"]
     end
 
     subgraph CORE["SIGIL DUE DILIGENCE CORE"]
-        READERS["Source Readers"]
-        MATCH["Entity Resolution Engine"]
-        CASE["Investigation and Casework"]
-        OWNERSHIP["Ownership Analysis"]
-        VALIDATION["Consistency Checks"]
-        REPORTS["Reporting Engine"]
+        READERS["Source readers"]
+        MATCH["Entity resolution engine"]
+        CASE["Investigation and casework"]
+        OWNERSHIP["Ownership analysis"]
+        VALIDATION["Consistency checks"]
+        REPORTS["Reporting engine"]
 
         READERS --> MATCH
         MATCH --> CASE
@@ -254,10 +270,10 @@ flowchart TB
     end
 
     subgraph EVIDENCE["INVESTIGATION EVIDENCE"]
-        ORIGINAL["Original Source Records"]
-        DECISIONS["Human Review Decisions"]
-        EVENTS["Hash-linked Event History"]
-        OUTPUT["Reports and Exports"]
+        ORIGINAL["Source records"]
+        DECISIONS["Human review decisions"]
+        EVENTS["Hash-linked event history"]
+        OUTPUT["Reports and exports"]
     end
 
     INPUT --> READERS
@@ -265,118 +281,115 @@ flowchart TB
     CASE --> DECISIONS
     CASE --> EVENTS
     REPORTS --> OUTPUT
+```
 
-Project structure
+### Repository components
 
-Directory| Purpose
-"engine/ddlink/"| Record matching engine
-"engine/namevariants/"| Name-variant processing
-"sigil_dd/"| Main application and backend
-"sigil_dd/bods/"| BODS integration
-"sigil_dd/demo/"| Invented demonstration datasets
-"web/"| Frontend application
-"tests/"| Automated tests
-"docs/"| Documentation and test results
+| Directory | Responsibility |
+|---|---|
+| `engine/ddlink/` | Record matching engine |
+| `engine/namevariants/` | Name-variant processing |
+| `sigil_dd/` | Main application and backend |
+| `sigil_dd/bods/` | BODS integration |
+| `sigil_dd/demo/` | Invented demonstration datasets |
+| `web/` | Frontend application |
+| `tests/` | Automated tests |
+| `docs/` | Documentation and test results |
 
-06. Supported Data Standards and Formats
+## Supported data formats
 
-The application supports the following data formats:
+| Format | Support |
+|---|---|
+| CSV | Supported |
+| XLSX | Supported |
+| JSON | Supported |
+| BODS 0.4 | Supported |
 
-Format| Support
-CSV| Yes
-XLSX| Yes
-JSON| Yes
-BODS 0.4| Yes
+### Beneficial Ownership Data Standard
 
-Beneficial Ownership Data Standard
+SIGIL Due Diligence includes support for the **Beneficial Ownership Data Standard (BODS) version 0.4**, published by [Open Ownership](https://standard.openownership.org/).
 
-SIGIL Due Diligence includes support for the Beneficial Ownership Data Standard (BODS) version 0.4.
+BODS provides a structured approach to representing beneficial ownership information. The application uses the standard for interoperability. This does not mean that Open Ownership has reviewed, certified or endorsed SIGIL Due Diligence.
 
-BODS is published by Open Ownership and provides a structured approach to representing beneficial ownership information.
-
-The application uses the standard for interoperability. This does not imply that Open Ownership has reviewed, certified or endorsed SIGIL Due Diligence.
-
-07. Operating Modes
+## Operating modes
 
 SIGIL Due Diligence provides two operating modes.
 
-A. Standalone Browser Mode
+### A. Standalone browser mode
 
-The standalone application runs directly from an HTML file.
+The standalone application runs directly from the `SIGIL-Due-Diligence.html` file.
 
-Characteristics:
+**Characteristics**
 
 - No installation required.
 - Works offline.
 - No external application dependency for the standalone file.
 - Investigation work is stored in the browser.
-- Investigations can be saved as one file.
+- Investigations can be saved as a file.
 
-Documented capacity: Up to 5,000 people and 5,000 companies in one run.
+**Documented capacity:** up to 5,000 people and 5,000 companies in one run.
 
-Supported browsers: Recent desktop versions of Chrome, Edge, Firefox and Safari.
+**Supported browsers:** recent desktop versions of Chrome, Edge, Firefox and Safari.
 
-How to start
+**How to start**
 
-1. Download the release package.
-2. Extract the ZIP archive.
-3. Open "SIGIL-Due-Diligence.html".
+1. Download the project package or standalone HTML file.
+2. If you downloaded the ZIP package, extract it.
+3. Open `SIGIL-Due-Diligence.html` in a supported browser.
 4. Follow the interactive application guide.
 
-B. Python Local Mode
+### B. Python local mode
 
-The Python mode is designed for larger investigations.
+Python mode is designed for larger investigations and runs locally.
 
-Requirements:
+**Requirements**
 
 - Python 3.10 or newer.
 - Approximately 3 GB of memory for the documented upper capacity.
 
-Documented capacity: Up to 20,000 people and 20,000 companies in one run.
+**Documented capacity:** up to 20,000 people and 20,000 companies in one run.
 
-How to start
+**Launch options**
 
-Operating system| Launcher
-Windows| "start.bat"
-macOS| "start.command"
-Linux| "start.sh"
-Manual| "python -m sigil_dd"
+| Operating system | Launcher |
+|---|---|
+| Windows | `start.bat` |
+| macOS | `start.command` |
+| Linux | `start.sh` |
+| Manual | `python -m sigil_dd` |
 
 Keep the terminal open while using the application.
 
-08. Performance Reference
+## Performance reference
 
-The following performance figures are reported in the project's test documentation dated 26 December 2026.
+The following figures are reported in the project's test documentation dated 26 December 2026. They are reference results, not performance guarantees.
 
-Dataset size| Browser mode| Python local mode
-2,000 records| ~6 seconds| ~2 seconds
-5,000 records| ~25–29 seconds| Not reported
-20,000 records| Not supported| ~2 min 15 sec–2 min 35 sec
+| Dataset size | Browser mode | Python local mode |
+|---|---:|---:|
+| 2,000 records | Approximately 6 seconds | Approximately 2 seconds |
+| 5,000 records | Approximately 25–29 seconds | Not reported |
+| 20,000 records | Not supported | Approximately 2 min 15 sec–2 min 35 sec |
 
-The reported 20,000-record Python run used approximately 3 GB of memory.
+The reported 20,000-record Python run used approximately 3 GB of memory. Actual performance depends on hardware, available memory and dataset characteristics.
 
-Actual performance depends on hardware, available memory and dataset characteristics.
-
-09. Privacy and Security
+## Privacy, security and limitations
 
 SIGIL Due Diligence is designed for local operation and data control.
 
-The standalone browser version operates offline and does not require uploading investigation data to an external service.
+The standalone browser version operates offline and does not require investigation data to be uploaded to an external service.
 
-Important limitations
+### Important limitations
 
 - Investigation files are not encrypted by the application.
 - Reviewer identity is entered as text and is not independently authenticated.
 - Hash-linked history is not an immutable external ledger.
 - Multi-user accounts and role-based access controls are not provided.
 - The application has not been independently security-certified.
-- Real-world datasets have not been used in the documented tests.
+- The documented tests use invented datasets, not real-world investigation data.
 
-Users should protect investigation files and the computers on which they are stored.
+Users are responsible for protecting investigation files and the computers on which they are stored. Do not use the preview release as the sole basis for high-impact decisions without appropriate independent verification and institutional controls.
 
-See ""SECURITY.md"" (SECURITY.md) for additional security information.
-
-10. Testing and Validation
+## Testing
 
 The project includes an automated test suite and documented browser walkthroughs.
 
@@ -392,18 +405,18 @@ The project's test report dated 26 December 2026 records:
 
 The report also identifies areas not covered by testing, including real-world datasets, actual screen-reader use, Safari on a Mac and additional mobile devices.
 
-These are project-reported results, not independent certification.
+These are **project-reported test results**, not independent certification or an external security audit.
 
-Full test documentation: ""docs/TEST_RESULTS.md"" (docs/TEST_RESULTS.md).
+See [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) for the detailed report.
 
-11. Language Support
+## Languages
 
 The application supports:
 
 - English
 - French
 
-12. Community Participation
+## Community participation
 
 The Community Edition is intended to support evaluation, learning, experimentation and constructive feedback.
 
@@ -416,34 +429,40 @@ Community members can contribute by:
 - Suggesting improvements.
 - Contributing code in accordance with the project's licence.
 
-Please review the project's security guidance before submitting vulnerability information.
+Please avoid publishing sensitive personal, investigative or security information in public issues. Use appropriate private channels for sensitive disclosures.
 
-13. Project Status
+## Project status
 
-SIGIL Due Diligence — Community Edition
-
-Current release: "1.0.0-preview.1"
+**SIGIL Due Diligence — Community Edition**  
+Current release: **1.0.0-preview.1**
 
 The Community Edition provides access to the documented investigative functionality while further development, testing and refinement continue.
 
-This is a preview release and should not be interpreted as a certified production system or an institutional endorsement.
+This is a preview release. It should not be interpreted as a certified production system, regulatory accreditation or institutional endorsement.
 
-14. Licence
+## Licence and acknowledgements
 
-SIGIL Due Diligence is distributed under the Mozilla Public License 2.0 (MPL-2.0).
-
-See the ""LICENSE"" (LICENSE) file for the complete terms.
+SIGIL Due Diligence is distributed under the **Mozilla Public License 2.0 (MPL-2.0)**. See the [LICENSE](LICENSE) file for the complete terms.
 
 Copyright © 2026 SIGIL SARL.
 
-Third-party notices and trademark information are provided in the corresponding repository documentation where applicable.
+Third-party notices and applicable licence information are provided in:
+
+- [NOTICE](NOTICE)
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+- [LICENSES/](LICENSES/)
+
+BODS is published by [Open Ownership](https://standard.openownership.org/). SIGIL Due Diligence's use of the standard does not imply endorsement by Open Ownership.
 
 ---
 
-<p align="center">SIGIL SARL
+<div align="center">
 
-Sovereign Integrity Governance Infrastructure Labs
+**SIGIL SARL**  
+*Sovereign Integrity Governance Infrastructure Labs*
 
 Building sovereign infrastructure for integrity, transparency and institutional accountability.
 
-</p>
+[Repository](https://github.com/thuram-nana/Due-Diligence-Beneficial-Ownership-) · [Changelog](CHANGELOG.md) · [Licence](LICENSE)
+
+</div>
