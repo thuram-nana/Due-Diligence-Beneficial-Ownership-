@@ -1,0 +1,46 @@
+name: Documentation issue
+description: Report missing, unclear, or incorrect documentation.
+title: "[DOCS] "
+labels:
+
+- documentation
+  body:
+
+- type: dropdown
+  id: category
+  attributes:
+  label: Documentation category
+  options:
+  - Installation
+  - Configuration
+  - Usage instructions
+  - API or technical reference
+  - Data formats and interoperability
+  - Translation
+  - Other
+  validations:
+  required: true
+
+- type: textarea
+  id: issue
+  attributes:
+  label: What needs improvement?
+  description: Identify the unclear, missing, or incorrect information.
+  validations:
+  required: true
+
+- type: textarea
+  id: location
+  attributes:
+  label: Where is the documentation located?
+  description: Provide a filename, section, or URL.
+  validations:
+  required: false
+
+- type: textarea
+  id: suggestion
+  attributes:
+  label: Suggested correction
+  description: Explain how the documentation could be improved.
+  validations:
+  required: false
