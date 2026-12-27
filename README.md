@@ -105,30 +105,31 @@ The workflow preserves the distinction between original source information, algo
 ### End-to-end workflow
 
 ```mermaid
+%%{init: {"theme":"dark","themeVariables":{"fontSize":"14px"},"flowchart":{"htmlLabels":true,"wrappingWidth":240,"nodeSpacing":42,"rankSpacing":38}}}%%
 flowchart TD
-    A([Start investigation]) --> B[01 · Create investigation]
-    B --> C[Define purpose and legal basis]
-    C --> D[02 · Import source records]
-    D --> E[CSV · XLSX · JSON · BODS 0.4]
-    E --> F[03 · Read and process records]
-    F --> G[04 · Entity resolution]
-    G --> H[Generate candidate matches]
-    H --> I[Compare attributes and source evidence]
-    I --> J{05 · Human review}
-    J -->|Supported| K[Supported identity link]
-    J -->|Rejected| L[Rejected candidate]
-    J -->|Unresolved| M[Leave open for further review]
-    K --> N[06 · Ownership reconstruction]
-    N --> O[Build ownership relationships]
-    O --> P[07 · Consistency checks]
-    P --> Q[Identify inconsistencies and evidence gaps]
-    Q --> R[08 · Investigative reporting]
-    R --> S[Export reports and evidence]
-    S --> T[09 · Review investigation history]
-    T --> U([Investigation output])
+    A(["Start<br/>investigation"]) --> B["01 · Create<br/>investigation"]
+    B --> C["Define purpose<br/>and legal basis"]
+    C --> D["02 · Import<br/>source records"]
+    D --> E["CSV · XLSX · JSON<br/>BODS 0.4"]
+    E --> F["03 · Read and process<br/>source records"]
+    F --> G["04 · Resolve<br/>entities"]
+    G --> H["Generate candidate<br/>matches"]
+    H --> I["Compare attributes<br/>and source evidence"]
+    I --> J{"05 · Human<br/>review"}
+    J -->|Supported| K["Supported identity<br/>link"]
+    J -->|Rejected| L["Rejected<br/>candidate"]
+    J -->|Unresolved| M["Leave open for<br/>further review"]
+    K --> N["06 · Reconstruct<br/>ownership"]
+    N --> O["Build ownership<br/>relationships"]
+    O --> P["07 · Run consistency<br/>checks"]
+    P --> Q["Identify inconsistencies<br/>and evidence gaps"]
+    Q --> R["08 · Prepare<br/>investigative report"]
+    R --> S["Export reports<br/>and evidence"]
+    S --> T["09 · Review investigation<br/>history"]
+    T --> U(["Investigation<br/>output"])
 
     classDef start fill:#172554,stroke:#3b82f6,color:#fff,stroke-width:2px
-    classDef process fill:#25282b,stroke:#64748b,color:#fff
+    classDef process fill:#25282b,stroke:#94a3b8,color:#fff,stroke-width:1.5px
     classDef decision fill:#422006,stroke:#e0623f,color:#fff,stroke-width:2px
     classDef output fill:#123524,stroke:#22a06b,color:#fff,stroke-width:2px
     class A start
