@@ -1,0 +1,808 @@
+{
+ "_comment": "Shared rule data for the Python and JavaScript engines. Edit here only; tools/build_page.py inlines it into the web page. All entries are generic language rules, not data about any person.",
+ "char_map": {
+  "ß": "ss",
+  "æ": "ae",
+  "œ": "oe",
+  "ø": "o",
+  "ł": "l",
+  "đ": "d",
+  "ð": "d",
+  "þ": "th",
+  "ı": "i",
+  "ŋ": "ng",
+  "ɛ": "e",
+  "ɔ": "o",
+  "ə": "e",
+  "ʼ": "'",
+  "ς": "σ",
+  "ـ": "",
+  "‌": "",
+  "‍": ""
+ },
+ "expand_map": {
+  "ä": "ae",
+  "ö": "oe",
+  "ü": "ue"
+ },
+ "apostrophes": "'’‘`´ʹʻʼ′",
+ "hyphens": "-‐‑‒–—―",
+ "particles": [
+  "de",
+  "du",
+  "des",
+  "d",
+  "la",
+  "le",
+  "l",
+  "van",
+  "von",
+  "der",
+  "den",
+  "ter",
+  "ten",
+  "di",
+  "da",
+  "dal",
+  "del",
+  "della",
+  "dos",
+  "das",
+  "do",
+  "ben",
+  "bin",
+  "bint",
+  "ibn",
+  "ould",
+  "abu",
+  "abou",
+  "al",
+  "el",
+  "st",
+  "saint",
+  "sainte",
+  "ste",
+  "mac",
+  "mc"
+ ],
+ "titles": [
+  "mr",
+  "mrs",
+  "ms",
+  "miss",
+  "mme",
+  "mlle",
+  "dr",
+  "prof",
+  "pr",
+  "sir",
+  "hon",
+  "honorable",
+  "rev",
+  "fr",
+  "mgr",
+  "maitre",
+  "chief",
+  "alhaji",
+  "alhadji",
+  "elhadj",
+  "hadja",
+  "hajia",
+  "excellency",
+  "se",
+  "jr",
+  "sr",
+  "ii",
+  "iii",
+  "iv",
+  "esq",
+  "phd",
+  "md"
+ ],
+ "translit": [
+  [
+   "ph",
+   "f",
+   0.9,
+   "any",
+   true,
+   "ph/f spelling"
+  ],
+  [
+   "ou",
+   "u",
+   0.85,
+   "any",
+   true,
+   "French ou / English u"
+  ],
+  [
+   "ou",
+   "w",
+   0.82,
+   "start",
+   true,
+   "French ou / English w"
+  ],
+  [
+   "oo",
+   "ou",
+   0.85,
+   "any",
+   true,
+   "English oo / French ou"
+  ],
+  [
+   "tch",
+   "ch",
+   0.85,
+   "any",
+   true,
+   "French tch / English ch"
+  ],
+  [
+   "ch",
+   "sh",
+   0.85,
+   "any",
+   true,
+   "French ch / English sh"
+  ],
+  [
+   "dj",
+   "j",
+   0.85,
+   "any",
+   true,
+   "French dj / English j"
+  ],
+  [
+   "gn",
+   "ny",
+   0.82,
+   "any",
+   true,
+   "French gn / English ny"
+  ],
+  [
+   "y",
+   "i",
+   0.85,
+   "any",
+   true,
+   "y/i spelling"
+  ],
+  [
+   "ee",
+   "i",
+   0.8,
+   "any",
+   true,
+   "English ee / French i"
+  ],
+  [
+   "ck",
+   "k",
+   0.9,
+   "any",
+   true,
+   "ck/k spelling"
+  ],
+  [
+   "qu",
+   "k",
+   0.8,
+   "any",
+   true,
+   "French qu / English k"
+  ],
+  [
+   "c",
+   "k",
+   0.78,
+   "start",
+   true,
+   "c/k at word start"
+  ],
+  [
+   "x",
+   "ks",
+   0.8,
+   "any",
+   true,
+   "x/ks spelling"
+  ],
+  [
+   "ai",
+   "ei",
+   0.8,
+   "any",
+   true,
+   "ai/ei spelling"
+  ],
+  [
+   "h",
+   "",
+   0.82,
+   "start",
+   false,
+   "silent initial h"
+  ],
+  [
+   "e",
+   "",
+   0.8,
+   "end",
+   false,
+   "silent final e"
+  ],
+  [
+   "ah",
+   "a",
+   0.85,
+   "end",
+   false,
+   "final h dropped"
+  ],
+  [
+   "sch",
+   "sh",
+   0.85,
+   "any",
+   true,
+   "German sch / English sh"
+  ],
+  [
+   "sz",
+   "sh",
+   0.82,
+   "any",
+   true,
+   "Polish sz / English sh"
+  ],
+  [
+   "cz",
+   "ch",
+   0.82,
+   "any",
+   true,
+   "Polish cz / English ch"
+  ],
+  [
+   "ski",
+   "sky",
+   0.9,
+   "end",
+   true,
+   "Polish -ski / -sky"
+  ],
+  [
+   "ij",
+   "y",
+   0.85,
+   "any",
+   true,
+   "Dutch ij / y"
+  ],
+  [
+   "ll",
+   "y",
+   0.8,
+   "any",
+   true,
+   "Spanish ll / y"
+  ],
+  [
+   "v",
+   "w",
+   0.8,
+   "any",
+   true,
+   "v/w (German, Polish, Indic)"
+  ],
+  [
+   "j",
+   "y",
+   0.8,
+   "start",
+   true,
+   "j/y at word start (German, Slavic, Dutch)"
+  ],
+  [
+   "kh",
+   "h",
+   0.85,
+   "any",
+   true,
+   "kh/h (Arabic, Russian, Persian)"
+  ],
+  [
+   "zh",
+   "j",
+   0.8,
+   "any",
+   true,
+   "zh/j (Russian, Chinese pinyin)"
+  ],
+  [
+   "sh",
+   "s",
+   0.8,
+   "any",
+   true,
+   "sh/s (Japanese, Arabic, Indic)"
+  ],
+  [
+   "aa",
+   "a",
+   0.85,
+   "any",
+   true,
+   "long vowel aa / a (Indic, Arabic, Finnish)"
+  ]
+ ],
+ "dedouble_weight": 0.9,
+ "ocr": [
+  [
+   "rn",
+   "m"
+  ],
+  [
+   "m",
+   "rn"
+  ],
+  [
+   "cl",
+   "d"
+  ],
+  [
+   "d",
+   "cl"
+  ],
+  [
+   "vv",
+   "w"
+  ],
+  [
+   "w",
+   "vv"
+  ],
+  [
+   "l",
+   "i"
+  ],
+  [
+   "i",
+   "l"
+  ],
+  [
+   "l",
+   "1"
+  ],
+  [
+   "1",
+   "l"
+  ],
+  [
+   "o",
+   "0"
+  ],
+  [
+   "0",
+   "o"
+  ],
+  [
+   "s",
+   "5"
+  ],
+  [
+   "5",
+   "s"
+  ],
+  [
+   "e",
+   "c"
+  ],
+  [
+   "c",
+   "e"
+  ],
+  [
+   "u",
+   "v"
+  ],
+  [
+   "v",
+   "u"
+  ],
+  [
+   "n",
+   "ri"
+  ],
+  [
+   "ri",
+   "n"
+  ],
+  [
+   "b",
+   "6"
+  ],
+  [
+   "g",
+   "9"
+  ]
+ ],
+ "ocr_weight": 0.6,
+ "given_names": [
+  [
+   "mohamed",
+   "mohammed",
+   "muhammad",
+   "mohamad",
+   "mouhamed",
+   "mahamat",
+   "mamadou",
+   "mamoudou"
+  ],
+  [
+   "ibrahim",
+   "ibrahima",
+   "brahim",
+   "ebrahim"
+  ],
+  [
+   "abdul",
+   "abdoul",
+   "abdou"
+  ],
+  [
+   "aboubakar",
+   "abubakar",
+   "boubakar",
+   "abubakr",
+   "aboubacar",
+   "boubacar"
+  ],
+  [
+   "oumarou",
+   "umaru",
+   "oumar",
+   "omar",
+   "umar"
+  ],
+  [
+   "issa",
+   "isa"
+  ],
+  [
+   "moussa",
+   "musa",
+   "moses",
+   "moise"
+  ],
+  [
+   "youssouf",
+   "yusuf",
+   "joseph",
+   "youssef",
+   "jose",
+   "giuseppe",
+   "jozef",
+   "josef"
+  ],
+  [
+   "ahmed",
+   "ahmad",
+   "ahmadou",
+   "amadou",
+   "hamadou"
+  ],
+  [
+   "aissatou",
+   "aissa",
+   "aicha",
+   "aisha",
+   "ayesha"
+  ],
+  [
+   "fatimatou",
+   "fatima",
+   "fatime",
+   "fadimatou"
+  ],
+  [
+   "jean",
+   "john",
+   "johannes",
+   "jan",
+   "juan",
+   "joao",
+   "giovanni",
+   "johann",
+   "hans",
+   "ivan",
+   "ioannis",
+   "sean",
+   "yohannes"
+  ],
+  [
+   "pierre",
+   "peter",
+   "pietro",
+   "pedro",
+   "piotr",
+   "petr",
+   "pieter",
+   "petros"
+  ],
+  [
+   "jacques",
+   "james",
+   "jim"
+  ],
+  [
+   "guillaume",
+   "william",
+   "bill"
+  ],
+  [
+   "etienne",
+   "stephen",
+   "steven"
+  ],
+  [
+   "andre",
+   "andrew",
+   "andres",
+   "andrei",
+   "andrzej",
+   "andreas"
+  ],
+  [
+   "paul",
+   "pablo",
+   "paulo",
+   "pavel",
+   "paolo",
+   "pawel"
+  ],
+  [
+   "emmanuel",
+   "manuel",
+   "manu"
+  ],
+  [
+   "christophe",
+   "christopher",
+   "chris"
+  ],
+  [
+   "robert",
+   "bob",
+   "rob"
+  ],
+  [
+   "marie",
+   "mary",
+   "maria",
+   "mariya",
+   "mariam",
+   "maryam"
+  ],
+  [
+   "catherine",
+   "katherine",
+   "kathryn",
+   "cathy",
+   "ekaterina",
+   "katarzyna",
+   "caterina",
+   "katharina"
+  ],
+  [
+   "elisabeth",
+   "elizabeth",
+   "liz",
+   "beth"
+  ],
+  [
+   "michel",
+   "michael",
+   "mike",
+   "miguel",
+   "mikhail",
+   "michele",
+   "mikael"
+  ],
+  [
+   "francois",
+   "francis",
+   "frank"
+  ],
+  [
+   "thomas",
+   "tom"
+  ],
+  [
+   "daniel",
+   "dan"
+  ],
+  [
+   "samuel",
+   "sam"
+  ],
+  [
+   "benjamin",
+   "ben"
+  ],
+  [
+   "alexandre",
+   "alexander",
+   "alejandro",
+   "aleksandr",
+   "alessandro",
+   "aleksander"
+  ],
+  [
+   "george",
+   "georges",
+   "jorge",
+   "giorgio",
+   "georgios",
+   "yuri"
+  ],
+  [
+   "helene",
+   "helen",
+   "elena",
+   "yelena",
+   "helena"
+  ],
+  [
+   "sofia",
+   "sophie",
+   "sophia",
+   "zofia"
+  ]
+ ],
+ "given_name_weight": 0.88,
+ "weights": {
+  "split_punct": 0.97,
+  "join_punct": 0.95,
+  "drop_particle": 0.88,
+  "attach_particle": 0.92,
+  "expand_umlaut": 0.95,
+  "rotate": 0.95,
+  "permute": 0.8,
+  "all_initials": 0.7,
+  "first_initial": 0.65,
+  "drop_middle": 0.85
+ },
+ "match_weights": {
+  "tokens": 0.5,
+  "token_set": 0.2,
+  "jw_sorted": 0.15,
+  "phonetic": 0.15
+ },
+ "bands": [
+  [
+   0.92,
+   "strong"
+  ],
+  [
+   0.82,
+   "possible"
+  ],
+  [
+   0.7,
+   "weak"
+  ],
+  [
+   0,
+   "no match"
+  ]
+ ],
+ "scripts": {
+  "_comment": "Letters and marks outside the Latin ranges are kept as they are written (NFKC), so names in any script survive normalising and compare exactly. Only Latin has spelling-variant rules here; ddlink turns Cyrillic, Greek and Arabic into Latin first. In the marks_dropped ranges (Greek, Hebrew, Arabic, Syriac) vowel points and accents are dropped, since writers leave them out; elsewhere marks are part of the spelling and kept.",
+  "latin": [
+   [
+    0,
+    879
+   ],
+   [
+    6832,
+    6911
+   ],
+   [
+    7424,
+    7679
+   ],
+   [
+    7680,
+    7935
+   ],
+   [
+    8304,
+    8351
+   ],
+   [
+    8448,
+    8527
+   ],
+   [
+    11360,
+    11391
+   ],
+   [
+    42784,
+    43007
+   ],
+   [
+    43824,
+    43887
+   ],
+   [
+    64256,
+    64262
+   ],
+   [
+    65280,
+    65381
+   ],
+   [
+    67456,
+    67519
+   ],
+   [
+    119808,
+    120831
+   ],
+   [
+    122624,
+    122879
+   ]
+  ],
+  "marks_dropped": [
+   [
+    880,
+    1023
+   ],
+   [
+    7936,
+    8191
+   ],
+   [
+    1424,
+    1535
+   ],
+   [
+    64285,
+    64335
+   ],
+   [
+    1536,
+    1791
+   ],
+   [
+    1792,
+    1871
+   ],
+   [
+    1872,
+    1919
+   ],
+   [
+    2160,
+    2303
+   ],
+   [
+    64336,
+    65023
+   ],
+   [
+    65136,
+    65279
+   ]
+  ]
+ }
+}

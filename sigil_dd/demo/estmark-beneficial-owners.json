@@ -1,0 +1,3167 @@
+[
+ {
+  "statementId": "xb-reg-5e06a88c1f0ba1dce26cdce16c77abbfb0ae022f",
+  "declarationSubject": "XB-ENT-40117",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-40117",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Halcyra Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "40117",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2012-10-02",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "2 Station Road, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-2a9891c4c549b553e0af9960ce3f0caf86e26b98",
+  "declarationSubject": "XB-ENT-40117",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5001",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Varesko-Tamm, Elodie"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1971-03-14",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "5 Avenue du Phare, Port Averine",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-89acb996c840b4a885f957ea1144a98c50c310c0",
+  "declarationSubject": "XB-ENT-40117",
+  "statementDate": "2025-02-10",
+  "recordId": "XB-REL-8001",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-40117",
+   "interestedParty": "XB-PER-5001",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2016-03-01",
+     "share": {
+      "exact": 60,
+      "minimum": 60,
+      "maximum": 60
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-87d4bc049851f664726868c7e8867af8e5d67916",
+  "declarationSubject": "XB-ENT-40117",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8001",
+  "recordType": "relationship",
+  "recordStatus": "updated",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-40117",
+   "interestedParty": "XB-PER-5001",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2016-03-01",
+     "share": {
+      "exact": 75,
+      "minimum": 75,
+      "maximum": 75
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-86bf7f715c8064e39206729a09853cb4b25ce5ff",
+  "declarationSubject": "XB-ENT-40117",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5002",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Alexandre Kravendal"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Estmark",
+     "code": "XB"
+    }
+   ],
+   "birthDate": "1978-07-25",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "14 Market Street, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-f86510a1f32b04e08f15aa5fcc6146b41b9ed0ec",
+  "declarationSubject": "XB-ENT-40117",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8002",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-40117",
+   "interestedParty": "XB-PER-5002",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": false,
+     "startDate": "2016-03-01",
+     "share": {
+      "exact": 25,
+      "minimum": 25,
+      "maximum": 25
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-367a1116bb1b2877ccb2ccc3ca987f62773f77eb",
+  "declarationSubject": "XB-ENT-40117",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-40117-F1",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Orsane Capital Inc.",
+   "jurisdiction": {
+    "name": "Kelluna",
+    "code": "XC"
+   },
+   "identifiers": [],
+   "foundingDate": "2018-01-22",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "31 Quay Street, Lunel Bay",
+     "country": {
+      "name": "Kelluna",
+      "code": "XC"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-d7fa1b65abcb6708e01a2647472502293dadc647",
+  "declarationSubject": "XB-ENT-40117-F1",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8003",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-40117-F1",
+   "interestedParty": "XB-ENT-40117",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": false,
+     "startDate": "2020-11-15",
+     "share": {
+      "exact": 80,
+      "minimum": 80,
+      "maximum": 80
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-d204f102f3eafd5cc20c35ff8dff39ee83218dcb",
+  "declarationSubject": "XB-ENT-40388",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-40388",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Grand Estuary Nominees LLP",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "40388",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2001-07-19",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "9 Market Street, Varnby",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-7c9c1d6c1bbec0962aed522ca0feac01e2a0aa5a",
+  "declarationSubject": "XB-ENT-40402",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-40402",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Estuary Marine Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "40402",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2001-07-19",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "9 Market Street, Varnby",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-a6cff58a3a64853540f699e1450fee8708f99875",
+  "declarationSubject": "XB-ENT-40402",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8004",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-40402",
+   "interestedParty": "XB-ENT-40388",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2001-07-19",
+     "share": {
+      "exact": 100,
+      "minimum": 100,
+      "maximum": 100
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-9434f5152b4d8b6f52ebdcdae1270895ea3c1dd5",
+  "declarationSubject": "XB-ENT-40388",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8005",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-40388",
+   "interestedParty": {
+    "reason": "subjectUnableToConfirmOrIdentifyBeneficialOwner",
+    "description": "Owner not established by the register."
+   },
+   "interests": [
+    {
+     "type": "unknownInterest",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2001-07-19"
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-d311f168fff28947b08bafe9e08ee0816c13f15e",
+  "declarationSubject": "XB-ENT-41000",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-41000",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "GRANITE ENERGY SARL",
+   "jurisdiction": {
+    "name": "Novaria",
+    "code": "XA"
+   },
+   "identifiers": [],
+   "foundingDate": "2001-09-26",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "17 Quay Street, Estholm",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-acbd3d54d72332e8da56633d56c8d134fa5ce30c",
+  "declarationSubject": "XB-ENT-41000",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5003",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Stefan Halacstre"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Kelluna",
+     "code": "XC"
+    }
+   ],
+   "birthDate": "1961-08",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "141 Foundry Lane, Lunel Bay",
+     "country": {
+      "name": "Kelluna",
+      "code": "XC"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-3140ff92dc3572a9e7df7c6b9d0de21ff8c7f3be",
+  "declarationSubject": "XB-ENT-41000",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8006",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-41000",
+   "interestedParty": "XB-PER-5003",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2001-09-26",
+     "share": {
+      "exact": 100,
+      "minimum": 100,
+      "maximum": 100
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-4b3219c99254ef6e88311044333d59a4a1068e05",
+  "declarationSubject": "XB-ENT-41013",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-41013",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Beacon Farms SARL",
+   "jurisdiction": {
+    "name": "Novaria",
+    "code": "XA"
+   },
+   "identifiers": [],
+   "foundingDate": "1991-04-06",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "79 Rue de l'Écluse, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-a79d5e88765ee5294392a355c282cb4a5f360493",
+  "declarationSubject": "XB-ENT-41013",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5004",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "M. Dunmarrow"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1989-02-17",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "81 Rue des Tisserands, Saint-Orlan",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-cb0e214cf272238f4de7149a4e5b508d2ac66ee4",
+  "declarationSubject": "XB-ENT-41013",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8007",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-41013",
+   "interestedParty": "XB-PER-5004",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1991-04-06",
+     "share": {
+      "exact": 25,
+      "minimum": 25,
+      "maximum": 25
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-f3eea70c33bb78aa320d31788d2f4f070929db9f",
+  "declarationSubject": "XB-ENT-41026",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-41026",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "NIMBUS CONSTRUCTION LIMITED",
+   "jurisdiction": {
+    "name": "Novaria",
+    "code": "XA"
+   },
+   "identifiers": [],
+   "foundingDate": "2019-09-27",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "54 Market Street, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-f0871d8a374938e5ca0cf858d99b279acb0b3747",
+  "declarationSubject": "XB-ENT-41026",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5005",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "I. Quenteroy"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1994-09-14",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "130 Market Street, Saint-Orlan",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-1df0089b80bb2c1751838ea4db5859fafa62467e",
+  "declarationSubject": "XB-ENT-41026",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8008",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-41026",
+   "interestedParty": "XB-PER-5005",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2019-09-27",
+     "share": {
+      "exact": 50,
+      "minimum": 50,
+      "maximum": 50
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-21d9eec338a78973e126a70728e7bd0182deaffb",
+  "declarationSubject": "XB-ENT-41039",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-41039",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Tidal Fisheries SARL",
+   "jurisdiction": {
+    "name": "Novaria",
+    "code": "XA"
+   },
+   "identifiers": [],
+   "foundingDate": "2019-11-17",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "125 Market Street, Varnby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-d294c6a57d6df551107abc8f6eff840d90f8643e",
+  "declarationSubject": "XB-ENT-41039",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5006",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Lennart Zambrlele"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1952-09-02",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "166 Quay Street, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-217de1baa07d53435b9775bd0d59bce331590ba8",
+  "declarationSubject": "XB-ENT-41039",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8009",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-41039",
+   "interestedParty": "XB-PER-5006",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2019-11-17",
+     "share": {
+      "exact": 50,
+      "minimum": 50,
+      "maximum": 50
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-9e6ccfcb0999472e2707882fa3a93a19fcc694d0",
+  "declarationSubject": "XB-ENT-41052",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-41052",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "INDIGO TIMBER SARL",
+   "jurisdiction": {
+    "name": "Novaria",
+    "code": "XA"
+   },
+   "identifiers": [],
+   "foundingDate": "1993-06-05",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "101 Avenue du Phare, Port Averine",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-4cd982f5c32c6fd839f2c9af1c3352ceceb377c4",
+  "declarationSubject": "XB-ENT-41052",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5007",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "PELLANDRE, Bertrand"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1960-06",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "18 Avenue du Phare, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-eb3df6c53ef95c6f28b4aba759ac543f37cb507c",
+  "declarationSubject": "XB-ENT-41052",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8010",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-41052",
+   "interestedParty": "XB-PER-5007",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1993-06-05",
+     "share": {
+      "exact": 100,
+      "minimum": 100,
+      "maximum": 100
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-d19ffbef22f17aebef75342b47ed125f046af13f",
+  "declarationSubject": "XB-ENT-41065",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-41065",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Lagoon Pharma Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "41065",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1979-05-15",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "128 Foundry Lane, Saint-Orlan",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-7fed1423d897cdf03d84cd606bbcbbf3de6d86cd",
+  "declarationSubject": "XB-ENT-41065",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5008",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Odile Brisemoor"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1954-03-25",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "24 Market Street, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-6a01571318adb9efb34c0a224ba815893f5d58bc",
+  "declarationSubject": "XB-ENT-41065",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8011",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-41065",
+   "interestedParty": "XB-PER-5008",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1979-05-15",
+     "share": {
+      "exact": 50,
+      "minimum": 50,
+      "maximum": 50
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-db9432da83c858029749479343369b0c27b7c15a",
+  "declarationSubject": "XB-ENT-42000",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42000",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Lantern Telecom Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42000",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2010-10-17",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "115 Station Road, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-524a6d6ee000d4cff96bd32b879885a0fe47aeb0",
+  "declarationSubject": "XB-ENT-42000",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8012",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42000",
+   "interestedParty": "XB-PER-5007",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2010-10-17",
+     "share": {
+      "exact": 50,
+      "minimum": 50,
+      "maximum": 50
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-6b87635a1b15cfd46448bfc0f80ba9a6740bde75",
+  "declarationSubject": "XB-ENT-42017",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42017",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Nimbus Transport Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42017",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1997-04-03",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "11 Foundry Lane, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-aa0da35f920cff0f44efbfd63f6b8649887b8953",
+  "declarationSubject": "XB-ENT-42017",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5009",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Kwesi Okwunari"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Estmark",
+     "code": "XB"
+    }
+   ],
+   "birthDate": "1957-07-09",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "75 Rue des Tisserands, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-f1ce0e1b4cc4c6db1c6cd4f097558c1c0b84afbc",
+  "declarationSubject": "XB-ENT-42017",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8013",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42017",
+   "interestedParty": "XB-PER-5009",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1997-04-03",
+     "share": {
+      "exact": 30,
+      "minimum": 30,
+      "maximum": 30
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-4ae25d64e5bc53e021f6a3e250fe79619090b8fe",
+  "declarationSubject": "XB-ENT-42034",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42034",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Juniper Textiles Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42034",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2021-02-01",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "72 Rue de l'Écluse, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-f4aeb078f3dd3f6c2b349735c481193591f654bb",
+  "declarationSubject": "XB-ENT-42034",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5010",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Olivier Duraevlle"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Estmark",
+     "code": "XB"
+    }
+   ],
+   "birthDate": "1981-09-17",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "55 Foundry Lane, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-ae4216f97cc630fd650e67979fa76bac911b90d0",
+  "declarationSubject": "XB-ENT-42034",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8014",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42034",
+   "interestedParty": "XB-PER-5010",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2021-02-01"
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-51d2373c50fa1b016cc34a0b3202d0ab74b244d6",
+  "declarationSubject": "XB-ENT-42051",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42051",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Nimbus Shipping Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42051",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2001-09-16",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "83 Avenue du Phare, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-486db70777370706cd22a151208c22d39aa3e80b",
+  "declarationSubject": "XB-ENT-42051",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5011",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Olivier Santorrel"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1974-10-22",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "137 Avenue du Phare, Port Averine",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-123d5092e4074b41bbd8023e04a8375e445d9d47",
+  "declarationSubject": "XB-ENT-42051",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8015",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42051",
+   "interestedParty": "XB-PER-5011",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2001-09-16",
+     "share": {
+      "exact": 60,
+      "minimum": 60,
+      "maximum": 60
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-fcc005f25fd22a8658620acdd2036415c6cb80d5",
+  "declarationSubject": "XB-ENT-42068",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42068",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Basalt Construction Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42068",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2011-05-03",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "62 Market Street, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-c62c7faf808917f6bfd8df4fbaf59e72bd6c6f07",
+  "declarationSubject": "XB-ENT-42068",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5012",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Halina Tarkwell"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1984-12-02",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "29 Avenue du Phare, Saint-Orlan",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-58718f1496eca093b66cf74e61744ccef7dcf602",
+  "declarationSubject": "XB-ENT-42068",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8016",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42068",
+   "interestedParty": "XB-PER-5012",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2011-05-03",
+     "share": {
+      "exact": 60,
+      "minimum": 60,
+      "maximum": 60
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-a7e0ff66b425ff70410d2052e3a47b64817525e4",
+  "declarationSubject": "XB-ENT-42085",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42085",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Harbour Fisheries Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42085",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1992-03-06",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "85 Rue de l'Écluse, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-694f2ade1dfdc7f30d2d74fdc8f0900d43b38886",
+  "declarationSubject": "XB-ENT-42085",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5013",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Salome Thcandora"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Estmark",
+     "code": "XB"
+    }
+   ],
+   "birthDate": "1980-09-06",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "130 Station Road, Varnby",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-0115d3c99d6120442bbfd3a408f821ea5e8421b8",
+  "declarationSubject": "XB-ENT-42085",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8017",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42085",
+   "interestedParty": "XB-PER-5013",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1992-03-06",
+     "share": {
+      "exact": 100,
+      "minimum": 100,
+      "maximum": 100
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-8b3e48f03b51a3c48c25176c7bcac72be57cf238",
+  "declarationSubject": "XB-ENT-42085",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5014",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Bertrand Ngassori"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1974-06-20",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "176 Rue des Tisserands, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-3219d48fc8cacb6e364507a3759c6d4c996830a7",
+  "declarationSubject": "XB-ENT-42085",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8018",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42085",
+   "interestedParty": "XB-PER-5014",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1992-03-06",
+     "share": {
+      "exact": 50,
+      "minimum": 50,
+      "maximum": 50
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-8b42e61855b4398ce1c5edb19375cb0003f9cb67",
+  "declarationSubject": "XB-ENT-42102",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42102",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Juniper Foods Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42102",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1992-03-01",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "20 Rue de l'Écluse, Varnby",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-b013877aee4066f44e90558ed83e7b32424da47d",
+  "declarationSubject": "XB-ENT-42102",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5015",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Rafael Quenteory"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1954-04-05",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "57 Lighthouse Road, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-83395553134e40cf7dbec8a1bd96c053d51008cc",
+  "declarationSubject": "XB-ENT-42102",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8019",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42102",
+   "interestedParty": "XB-PER-5015",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1992-03-01",
+     "share": {
+      "exact": 100,
+      "minimum": 100,
+      "maximum": 100
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-e744f35e016a5ca34dfac387b51b8530c085bb5d",
+  "declarationSubject": "XB-ENT-42119",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42119",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Lagoon Mining Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42119",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1996-11-27",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "80 Lighthouse Road, Varnby",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-a9bb33cc426eae386bdfbee29bf75c74c5a06fcc",
+  "declarationSubject": "XB-ENT-42119",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5016",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Odile Thonrevik"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1992-02-16",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "39 Market Street, Saint-Orlan",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-a6b8dc27cdc9e173f78c13a4807bdfd73a980643",
+  "declarationSubject": "XB-ENT-42119",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8020",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42119",
+   "interestedParty": "XB-PER-5016",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1996-11-27"
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-cf76a8bef715b64230ebf8c8d56c462fa6b32665",
+  "declarationSubject": "XB-ENT-42136",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42136",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Mistral Trading Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42136",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2017-02-02",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "56 Avenue du Phare, Varnby",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-3a4a44e4d852b5c195aed2cc66595c8b75406c20",
+  "declarationSubject": "XB-ENT-42136",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5017",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Amara Omberlin"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1990-06-13",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "58 Lighthouse Road, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-196b72475351aad59dae03df700dc70128d5b19e",
+  "declarationSubject": "XB-ENT-42136",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8021",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42136",
+   "interestedParty": "XB-PER-5017",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2017-02-02",
+     "share": {
+      "exact": 30,
+      "minimum": 30,
+      "maximum": 30
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-67ddde910316dd0a8037469f811ac611cb646e5a",
+  "declarationSubject": "XB-ENT-42153",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42153",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Nimbus Consulting Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42153",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1998-09-09",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "61 Rue de l'Écluse, Varnby",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-e37b3607c826c9cb9716a03e29a09fc6b5bc7f13",
+  "declarationSubject": "XB-ENT-42153",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5018",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Thandi Quenteroy"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Estmark",
+     "code": "XB"
+    }
+   ],
+   "birthDate": "1973-01-12",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "70 Lighthouse Road, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-7389b7799294e38b8c2d03d67e32e47114c089cc",
+  "declarationSubject": "XB-ENT-42153",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8022",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42153",
+   "interestedParty": "XB-PER-5018",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1998-09-09",
+     "share": {
+      "exact": 25,
+      "minimum": 25,
+      "maximum": 25
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-08c6516e3562b314479263c939ade27df327f9b2",
+  "declarationSubject": "XB-ENT-42170",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42170",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Delta Farms Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42170",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1991-09-20",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "39 Rue de l'Écluse, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-3481cb1c233012270e560f3481a570f33f46b461",
+  "declarationSubject": "XB-ENT-42170",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5019",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Ingrid Dunmarrow"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Novaria",
+     "code": "XA"
+    }
+   ],
+   "birthDate": "1955-07-16",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "35 Lighthouse Road, Kellerby",
+     "country": {
+      "name": "Novaria",
+      "code": "XA"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-b62ea11e871efdf8a386fd718fef004cbd21b90e",
+  "declarationSubject": "XB-ENT-42170",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8023",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42170",
+   "interestedParty": "XB-PER-5019",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1991-09-20",
+     "share": {
+      "exact": 60,
+      "minimum": 60,
+      "maximum": 60
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-41fc7117d362bb02dd870147b75741d99197a9e2",
+  "declarationSubject": "XB-ENT-42187",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42187",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Copper Telecom LLP",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42187",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1987-05-22",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "20 Quay Street, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-4b744d94676b5320ee446b9614cf562f2853b22d",
+  "declarationSubject": "XB-ENT-42187",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-PER-5020",
+  "recordType": "person",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "personType": "knownPerson",
+   "names": [
+    {
+     "type": "legal",
+     "fullName": "Lennart Wexohlme"
+    }
+   ],
+   "nationalities": [
+    {
+     "name": "Estmark",
+     "code": "XB"
+    }
+   ],
+   "birthDate": "1951-08-19",
+   "addresses": [
+    {
+     "type": "service",
+     "address": "95 Quay Street, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-ca1bc28d93d20380f57527fef5976a8b6d124690",
+  "declarationSubject": "XB-ENT-42187",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8024",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42187",
+   "interestedParty": "XB-PER-5020",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1987-05-22",
+     "share": {
+      "exact": 30,
+      "minimum": 30,
+      "maximum": 30
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-667e1a4a4cc4b55d3faea26998f0b997aebe8ea2",
+  "declarationSubject": "XB-ENT-42204",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42204",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Marble Foods LLP",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42204",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "2017-10-26",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "22 Avenue du Phare, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-c354ef82bd6668488ea01442628bbb0860c3554c",
+  "declarationSubject": "XB-ENT-42204",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8025",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42204",
+   "interestedParty": "XB-PER-5009",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "2017-10-26",
+     "share": {
+      "exact": 50,
+      "minimum": 50,
+      "maximum": 50
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-6ff03867f573ca0a25c213d98fc9b08738926a62",
+  "declarationSubject": "XB-ENT-42221",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-ENT-42221",
+  "recordType": "entity",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "entityType": {
+    "type": "registeredEntity"
+   },
+   "name": "Zephyr Energy Holdings Limited",
+   "jurisdiction": {
+    "name": "Estmark",
+    "code": "XB"
+   },
+   "identifiers": [
+    {
+     "id": "42221",
+     "scheme": "XB-REG",
+     "schemeName": "Estmark company register"
+    }
+   ],
+   "foundingDate": "1991-03-23",
+   "addresses": [
+    {
+     "type": "registered",
+     "address": "91 Foundry Lane, Estholm",
+     "country": {
+      "name": "Estmark",
+      "code": "XB"
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ },
+ {
+  "statementId": "xb-reg-eb8ff2473e3032321c9d9183db098ff749aca86d",
+  "declarationSubject": "XB-ENT-42221",
+  "statementDate": "2026-05-04",
+  "recordId": "XB-REL-8026",
+  "recordType": "relationship",
+  "recordStatus": "new",
+  "recordDetails": {
+   "isComponent": false,
+   "subject": "XB-ENT-42221",
+   "interestedParty": "XB-PER-5018",
+   "interests": [
+    {
+     "type": "shareholding",
+     "directOrIndirect": "direct",
+     "beneficialOwnershipOrControl": true,
+     "startDate": "1991-03-23",
+     "share": {
+      "exact": 50,
+      "minimum": 50,
+      "maximum": 50
+     }
+    }
+   ]
+  },
+  "publicationDetails": {
+   "publicationDate": "2026-05-11",
+   "bodsVersion": "0.4",
+   "publisher": {
+    "name": "Estmark Register of Beneficial Owners (invented)"
+   }
+  },
+  "source": {
+   "type": [
+    "officialRegister"
+   ],
+   "description": "Invented register extract"
+  }
+ }
+]

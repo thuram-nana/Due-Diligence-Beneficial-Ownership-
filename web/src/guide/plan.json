@@ -1,0 +1,104 @@
+{
+  "labels": {
+    "top.brand": "app.name", "top.guide": "nav.guide", "top.who": "", "top.lang": "", "top.theme": "", "top.skip": "app.skip",
+    "side.all": "nav.all", "side.overview": "nav.overview", "side.sources": "nav.sources", "side.matches": "nav.matches", "side.map": "nav.map",
+    "side.checks": "nav.checks", "side.report": "nav.report", "side.history": "nav.history", "side.guide": "nav.guide", "side.menu": "",
+    "close": "act.close", "cancel": "act.cancel", "save": "act.save", "retry": "act.retry", "copy": "act.copy", "page": "",
+
+    "start.demo": "start.demo", "start.new": "start.new", "start.bring": "start.bring_in", "start.open": "",
+    "case.title": "case.title", "case.question": "case.question", "case.basis": "case.basis", "case.reference": "case.reference", "case.create": "case.create",
+
+    "over.edit": "act.edit", "over.next": "", "over.alert": "", "over.save_file": "case.save_file", "over.delete": "case.delete", "over.delete_title": "case.title", "over.delete_yes": "act.yes_delete",
+
+    "src.add": "src.add", "src.open": "", "src.choose": "src.choose", "src.sheet": "src.sheet", "src.describes": "src.describes", "src.means": "src.means", "src.id_type": "src.id_type",
+    "src.name": "src.name", "src.kind": "src.kind", "src.origin": "src.origin", "src.retrieved": "src.retrieved", "src.once": "src.once_person", "src.note": "src.note", "src.add_it": "src.add_it",
+    "src.back": "", "src.edit": "act.edit", "src.original": "src.original", "src.search": "src.search", "src.record": "", "src.set_aside": "src.set_aside", "src.aside_reason": "d.reason", "src.use_again": "src.use_again",
+
+    "run.start": "run.start", "run.settings": "run.settings", "run.compare": "run.compare", "run.threshold": "run.threshold", "run.slider": "", "run.ids_exclude": "run.ids_exclude",
+    "tog.open": "tog.open", "tog.pick": "", "tog.reason": "d.reason", "tog.save": "",
+    "list.search": "src.search", "list.standing": "list.standing", "list.evidence": "list.evidence", "list.kind": "list.kind", "list.source": "list.source", "list.clear": "list.clear", "list.open": "",
+
+    "m.back": "", "m.turn": "", "d.supported": "d.supported", "d.rejected": "d.rejected", "d.inconclusive": "d.inconclusive", "d.reason": "d.reason", "d.quick": "", "d.save": "d.save_next",
+    "d.change": "d.change", "d.own": "d.own", "d.reopen": "d.reopen", "d.past": "d.history", "d.behind": "", "d.because": "",
+    "m.original": "m.original", "m.settings": "m.settings", "m.show_all": "m.show_all", "m.check": "m.check", "m.trace_file": "m.trace_file",
+    "reviewer.name": "reviewer.name", "reviewer.start": "reviewer.start",
+
+    "map.picture": "", "map.box": "", "map.zoom": "", "map.fit": "map.fit", "map.remove": "", "map.add": "map.add", "map.reset": "map.reset", "map.day": "map.day", "map.positions": "map.positions",
+    "map.name": "", "map.steps": "", "map.start_here": "map.start_here", "map.review_it": "map.review_it", "map.find": "map.find", "map.pick": "",
+
+    "chk.review": "map.review_it", "chk.go_review": "over.go_review", "chk.see_map": "chk.see_map", "chk.source": "src.title",
+
+    "rv.review": "over.go_review", "rv.lang": "rv.lang", "rv.weak": "rv.weak", "rv.map": "nav.map", "rv.report": "rv.report", "rv.evidence": "rv.evidence", "rv.decisions": "rv.decisions", "rv.bods": "rv.bods", "rv.preview": "rv.preview",
+
+    "h.verify": "h.verify", "h.repeat": "",
+
+    "tour.begin": "tour.begin", "tour.next": "tour.next", "tour.back": "tour.back", "tour.leave": "tour.leave", "tour.skip": "tour.skip",
+    "book.chapter": "", "book.show": "", "g.go": "", "g.close": "g.close"
+  },
+  "chapters": [
+    {"id": "idea", "stops": [
+      {"id": "what", "picture": "two"},
+      {"id": "questions", "picture": "own"},
+      {"id": "decide"},
+      {"id": "way", "picture": "way"}]},
+    {"id": "start", "stops": [
+      {"id": "top", "place": "start", "at": "top", "keys": ["top.brand", "top.guide", "top.who", "top.lang", "top.theme", "top.skip"]},
+      {"id": "doors", "place": "start", "at": "doors", "keys": ["start.demo", "start.new", "start.bring"]},
+      {"id": "form", "place": "start", "at": "caseform", "show": "newcase", "keys": ["case.title", "case.question", "case.basis", "case.reference", "case.create", "cancel", "close"]},
+      {"id": "list", "place": "start", "at": "cases", "show": "cases", "keys": ["start.open"]}]},
+    {"id": "overview", "stops": [
+      {"id": "menu", "place": "overview", "at": "side", "keys": ["side.all", "side.overview", "side.sources", "side.matches", "side.map", "side.checks", "side.report", "side.history", "side.guide", "side.menu"]},
+      {"id": "next", "place": "overview", "at": "next", "keys": ["over.next", "over.edit"]},
+      {"id": "numbers", "place": "overview", "at": "numbers", "keys": ["over.alert"]},
+      {"id": "keep", "place": "overview", "at": "keep", "keys": ["over.save_file", "over.delete"]},
+      {"id": "remove", "place": "overview", "at": "remove", "show": "remove", "keys": ["over.delete_title", "over.delete_yes"]}]},
+    {"id": "sources", "stops": [
+      {"id": "list", "place": "sources", "at": "sources", "keys": ["src.add", "src.open"]},
+      {"id": "file", "place": "sources", "item": "add", "at": "drop", "keys": ["src.choose"]},
+      {"id": "columns", "place": "sources", "item": "add", "at": "columns", "show": "columns", "keys": ["src.sheet", "src.describes", "src.means", "src.id_type"]},
+      {"id": "first", "place": "sources", "item": "add", "at": "first", "show": "columns", "keys": []},
+      {"id": "about", "place": "sources", "item": "add", "at": "about", "show": "columns", "keys": ["src.name", "src.kind", "src.origin", "src.retrieved", "src.once", "src.note", "src.add_it"]},
+      {"id": "one", "place": "sources", "item": "$source", "at": "onesource", "keys": ["src.back", "src.edit", "save", "src.original", "copy"]},
+      {"id": "records", "place": "sources", "item": "$source", "at": "records", "keys": ["src.search", "src.record", "page"]},
+      {"id": "aside", "place": "sources", "item": "$source", "at": "aside", "keys": ["src.set_aside", "src.aside_reason", "src.use_again"]}]},
+    {"id": "matches", "stops": [
+      {"id": "run", "place": "matches", "at": "run", "keys": ["run.start"]},
+      {"id": "settings", "place": "matches", "at": "run", "show": "settings", "keys": ["run.settings", "run.compare", "run.threshold", "run.slider", "run.ids_exclude"]},
+      {"id": "together", "place": "matches", "at": "together", "keys": ["tog.open"]},
+      {"id": "group", "place": "matches", "at": "group", "show": "together", "keys": ["tog.pick", "tog.reason", "tog.save"]},
+      {"id": "filters", "place": "matches", "at": "filters", "keys": ["list.search", "list.standing", "list.evidence", "list.kind", "list.source", "list.clear"]},
+      {"id": "list", "place": "matches", "at": "matchlist", "keys": ["list.open"]}]},
+    {"id": "match", "stops": [
+      {"id": "head", "place": "matches", "item": "$match", "at": "m.head", "keys": ["m.turn", "m.back"]},
+      {"id": "compare", "place": "matches", "item": "$match", "at": "m.compare", "keys": []},
+      {"id": "doubts", "place": "matches", "item": "$match", "at": "m.doubts", "keys": []},
+      {"id": "decide", "place": "matches", "item": "$match", "at": "decide", "keys": ["d.supported", "d.rejected", "d.inconclusive", "d.reason", "d.quick", "d.save"]},
+      {"id": "name", "place": "matches", "item": "$match", "at": "reviewer", "show": "reviewer", "keys": ["reviewer.name", "reviewer.start"]},
+      {"id": "after", "place": "matches", "item": "$changed", "at": "decide", "show": "change", "keys": ["d.change", "d.reopen", "d.past", "d.own", "d.because", "d.behind"]},
+      {"id": "trace", "place": "matches", "item": "$changed", "at": "m.trace", "keys": ["m.original", "m.settings", "m.show_all", "m.check", "m.trace_file"]}]},
+    {"id": "map", "stops": [
+      {"id": "picture", "place": "map", "at": "picture", "keys": ["map.box", "map.picture", "map.zoom", "map.fit"]},
+      {"id": "from", "place": "map", "at": "mapask", "keys": ["map.remove", "map.add", "map.reset", "map.day", "map.positions"]},
+      {"id": "find", "place": "map", "at": "finder", "show": "finder", "keys": ["map.find", "map.pick"]},
+      {"id": "common", "place": "map", "at": "common", "keys": ["map.name"]},
+      {"id": "card", "place": "map", "at": "nodecard", "show": "card", "keys": ["map.start_here", "map.review_it"]},
+      {"id": "chains", "place": "map", "at": "chains", "keys": ["map.steps"]}]},
+    {"id": "checks", "stops": [
+      {"id": "all", "place": "checks", "at": "chk.count", "keys": []},
+      {"id": "one", "place": "checks", "at": "chk.finding", "keys": ["chk.see_map", "chk.review", "chk.source", "chk.go_review"]}]},
+    {"id": "report", "stops": [
+      {"id": "set", "place": "report", "at": "repset", "keys": ["rv.lang", "rv.weak", "rv.map", "rv.review"]},
+      {"id": "files", "place": "report", "at": "files", "keys": ["rv.report", "rv.evidence", "rv.decisions", "rv.bods"]},
+      {"id": "preview", "place": "report", "at": "preview", "keys": ["rv.preview"]}]},
+    {"id": "history", "stops": [
+      {"id": "log", "place": "history", "at": "log", "keys": []},
+      {"id": "check", "place": "history", "at": "h.actions", "keys": ["h.verify", "h.repeat"]},
+      {"id": "print", "place": "history", "at": "headprint", "keys": []}]},
+    {"id": "end", "stops": [
+      {"id": "limits"},
+      {"id": "hand"},
+      {"id": "guide", "keys": ["tour.begin", "tour.next", "tour.back", "tour.leave", "tour.skip", "book.chapter", "book.show", "retry"]},
+      {"id": "practice", "keys": ["g.go", "g.close"]}]}
+  ],
+  "words": ["record", "source", "register", "match", "estimate", "evidence", "threshold", "run", "decision", "owner", "beneficial", "share", "chain", "circle", "office", "basis", "fingerprint", "bods"]
+}

@@ -1,0 +1,36 @@
+﻿SIGIL DUE DILIGENCE - START HERE
+
+1. Unpack the ZIP first. On Windows: right-click it, then Extract All.
+2. Double-click SIGIL-Due-Diligence.html. It opens in your browser.
+3. Press "Show me how it works". It explains every screen and every button.
+
+There is nothing to install, and it works without the internet.
+Your files stay on this computer. Nothing is sent to anyone.
+
+Leave the file where you put it, and open it in the same browser each time:
+that is where your work is kept. To keep an investigation for good, open it
+and press "Save as one file".
+The app tells you when the browser is getting full, and what to do then.
+
+Lists of more than 5,000 people or companies need Python 3.10 or newer on the
+computer, and the start file: start.bat on Windows, start.command on a Mac,
+start.sh on Linux. README.md says more.
+
+
+SIGIL DUE DILIGENCE - COMMENCEZ ICI
+
+1. Décompressez d'abord le ZIP. Sous Windows : clic droit, puis Extraire tout.
+2. Double-cliquez sur SIGIL-Due-Diligence.html. Il s'ouvre dans votre navigateur.
+3. Appuyez sur « Montrez-moi comment ça marche ». Il explique chaque écran et chaque bouton.
+
+Il n'y a rien à installer, et l'application marche sans internet.
+Vos fichiers restent sur cet ordinateur. Rien n'est envoyé à personne.
+
+Laissez le fichier à sa place et ouvrez-le toujours dans le même navigateur :
+c'est là que votre travail est gardé. Pour garder une enquête durablement,
+ouvrez-la et appuyez sur « Enregistrer en un seul fichier ».
+L'application vous dit quand le navigateur se remplit, et quoi faire alors.
+
+Au-delà de 5 000 personnes ou sociétés, il faut Python 3.10 ou plus récent sur
+l'ordinateur, et le fichier de démarrage : start.bat sous Windows,
+start.command sur Mac, start.sh sous Linux. README.md en dit plus.

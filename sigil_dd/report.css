@@ -1,0 +1,55 @@
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at https://mozilla.org/MPL/2.0/. */
+/* How the report looks. A saved report carries these rules inside it; the preview in the app links
+   to this file, because the app's own security policy lets no style stand in the page itself. */
+.report { font: 400 14px/1.5 "Plex Sans", system-ui, "Segoe UI", Roboto, sans-serif; color: #26282b; background: #fff; max-width: 900px; margin: 0 auto; padding: 44px 40px 60px; overflow-wrap: anywhere; text-align: left }
+.report * { box-sizing: border-box }
+.report b, .report q, .report td, .report code, .report .id { unicode-bidi: isolate }
+.report h1, .report h2, .report h3, .report p, .report ul, .report ol, .report dl, .report dd, .report figure { margin: 0; padding: 0 }
+.report ul, .report ol { list-style: none }
+.report h1 { font-size: 30px; line-height: 1.15; font-weight: 600; letter-spacing: -.015em; margin: 26px 0 14px }
+.report h2 { font-size: 20px; line-height: 1.25; font-weight: 600; margin: 44px 0 12px; padding-top: 12px; border-top: 2px solid #26282b }
+.report h3 { font-size: 15px; font-weight: 600; margin: 24px 0 8px }
+.report p + p { margin-top: 8px }
+.report .mast { display: flex; justify-content: space-between; gap: 20px; color: #54575b; font-size: 13px }
+.report .mast svg { vertical-align: -5px; margin-right: 8px }
+.report .question { font-size: 17px; line-height: 1.45; max-width: 44em }
+.report .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 28px; margin: 22px 0 }
+.report dt { font-size: 12.5px; color: #64676b }
+.report .box { border-left: 3px solid #e0623f; background: #f6f4ee; padding: 13px 18px; margin: 18px 0 }
+.report .box.bad { background: #f8e2db }
+.report .short li { padding: 7px 0 7px 22px; border-top: 1px solid #dad6ca; position: relative }
+.report .short li::before { content: ""; position: absolute; left: 3px; top: 15px; width: 8px; height: 2px; background: #e0623f }
+.report .hint, .report small { color: #64676b; font-size: 12.5px }
+.report code, .report .id { font-family: "Plex Mono", ui-monospace, Consolas, monospace; font-size: .92em }
+.report .id { white-space: nowrap }
+.report table { border-collapse: collapse; width: 100%; font-size: 13px }
+.report thead td { padding: 0; border-bottom: 1px solid #26282b }
+.report th { text-align: left; font-weight: 600; font-size: 12.5px; color: #54575b; padding: 5px 10px 5px 0; border-bottom: 1px solid #26282b; vertical-align: bottom }
+.report td { padding: 7px 10px 7px 0; border-bottom: 1px solid #dad6ca; vertical-align: top }
+.report .wide { overflow-x: auto }
+.report .map { border: 1px solid #dad6ca; padding: 14px; margin: 14px 0 }
+.report .map svg { display: block; max-width: 100%; height: auto; margin: 0 auto }
+.report .legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 12.5px; color: #54575b; margin-top: 10px }
+.report .chain { margin-top: 12px; break-inside: avoid }
+.report .chain li { border-top: 1px solid #dad6ca; padding: 5px 0 }
+.report .match { border: 1px solid #dad6ca; border-radius: 4px; padding: 10px 14px; margin: 10px 0; break-inside: avoid }
+.report .match > header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 18px; margin-bottom: 6px }
+.report .match table { table-layout: fixed }
+.report .match td, .report .match th { padding: 3px 10px 3px 0; border-bottom: 1px solid #ece9e0; vertical-align: top; line-height: 1.38 }
+.report .match th { width: 17%; font-weight: 400; color: #64676b }
+.report .match td:first-child { width: 17% }
+.report .match td:nth-child(3) { width: 31% }
+.report .match .none { color: #6c695f }
+.report .match p { margin-top: 5px; line-height: 1.42 }
+.report .v { font-weight: 600 }
+.report .v.supported { color: #0d6a62 } .report .v.rejected { color: #b23c25 } .report .v.inconclusive, .report .v.candidate { color: #7d5500 }
+.report .plus { color: #0d6a62 } .report .minus { color: #b23c25 }
+.report .finding { break-inside: avoid }
+.report .finding li { border-top: 1px solid #dad6ca; padding: 6px 0 }
+.report footer { margin-top: 44px; padding-top: 12px; border-top: 1px solid #dad6ca; color: #64676b; font-size: 12.5px }
+@media (max-width: 640px) { .report { padding: 24px 18px 40px } .report h1 { font-size: 25px } .report .facts { grid-template-columns: 1fr } .report .match { padding: 12px } .report .map { overflow-x: auto; padding: 10px } .report .map svg { max-width: none }
+  .report table.list, .report table.list tbody, .report table.list tr, .report table.list td { display: block; width: auto } .report table.list tr { border-bottom: 1px solid #8d897c; padding: 8px 0 } .report table.list thead { display: none } .report table.list td { border: 0; padding: 2px 0 } }
+@media print { .report .map svg { max-height: 228mm } .report .map { break-inside: avoid } .report { max-width: none; padding: 0; font-size: 10pt } .report h2 { break-after: avoid } .report h3 { break-after: avoid } .report thead { display: table-header-group } .report tr { break-inside: avoid } }
+@page { size: A4; margin: 17mm 15mm 18mm }
