@@ -1,0 +1,67 @@
+name: Bug report
+description: Report a reproducible problem in SIGIL Due Diligence.
+title: "[BUG] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report reproducible software problems.
+        Do not include real personal data, investigation records, credentials, or confidential institutional information.
+        For security vulnerabilities, follow SECURITY.md instead.
+
+  - type: input
+    id: version
+    attributes:
+      label: Software version
+      placeholder: "1.0.0-preview.1"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Operating environment
+      placeholder: "Operating system, Python version, browser, etc."
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem description
+      description: Explain what happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Include sanitized logs or screenshots where relevant.
+    validations:
+      required: false
