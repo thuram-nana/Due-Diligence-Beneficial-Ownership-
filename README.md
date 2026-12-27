@@ -11,11 +11,6 @@ Community Edition · Preview 1.0.0-preview.1
 
 **A locally operated investigation workspace for connecting records, reviewing identity candidates, analysing ownership structures and producing evidence-backed reports.**
 
-[![Community Edition](https://img.shields.io/badge/Edition-Community%20Edition-25282B?style=for-the-badge)](https://github.com/thuram-nana/Due-Diligence-Beneficial-Ownership-)
-[![Preview](https://img.shields.io/badge/Release-Preview-E0623F?style=for-the-badge)](https://github.com/thuram-nana/Due-Diligence-Beneficial-Ownership-/releases)
-[![Version](https://img.shields.io/badge/Version-1.0.0--preview.1-64748b?style=for-the-badge)](CHANGELOG.md)
-[![MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-2563eb?style=for-the-badge)](LICENSE)
-[![BODS](https://img.shields.io/badge/Data%20standard-BODS%200.4-0f766e?style=for-the-badge)](https://standard.openownership.org/)
 
 **Developed by SIGIL SARL**  
 *Sovereign Integrity Governance Infrastructure Labs*
