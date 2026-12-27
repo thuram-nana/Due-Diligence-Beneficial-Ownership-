@@ -1,43 +1,39 @@
 name: Feature request
 description: Propose an improvement or new capability.
 title: "[FEATURE] "
-labels:
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Explain the proposed improvement and the problem it addresses.
 
-- enhancement
-  body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or limitation
+      description: What problem are you trying to solve?
+    validations:
+      required: true
 
-- type: markdown
-  attributes:
-  value: |
-  Explain the proposed improvement and the problem it addresses.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the capability you would like to see.
+    validations:
+      required: true
 
-- type: textarea
-  id: problem
-  attributes:
-  label: Problem or limitation
-  description: What problem are you trying to solve?
-  validations:
-  required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
 
-- type: textarea
-  id: proposal
-  attributes:
-  label: Proposed solution
-  description: Describe the capability you would like to see.
-  validations:
-  required: true
-
-- type: textarea
-  id: alternatives
-  attributes:
-  label: Alternatives considered
-  validations:
-  required: false
-
-- type: textarea
-  id: impact
-  attributes:
-  label: Expected benefits
-  description: Explain how this would improve the project.
-  validations:
-  required: false
+  - type: textarea
+    id: impact
+    attributes:
+      label: Expected benefits
+      description: Explain how this would improve the project.
+    validations:
+      required: false
